@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dot Screen Register — a threshold print study</title>
+<meta name="description" content="Explore mathematical ordered dithering of original synthetic raster fields.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/dot-screen-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to screen bench</a>
+<header><span>DOT SCREEN / REGISTER</span><span>RASTER STUDIES · PLATE 16</span></header>
+<main><section class="intro"><div><p class="label">A FIELD OF 256 SAMPLES</p>
+<h1>One dot.<br>One decision.</h1>
+<p>Ordered dithering compares each synthetic grayscale value to a repeating threshold. Study how rank size and brightness offset affect a binary raster. This is numeric encoded intensity, not calibrated photometry or a printing workflow.</p></div>
+<img src="./art/register.svg" alt="Original black and blue dotted print register illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED RASTER / 16 × 16</p>
+<div class="rasters"><figure><figcaption>Applied grayscale</figcaption>
+<svg id="source" viewBox="0 0 160 160" role="img" aria-label="Applied grayscale raster"></svg></figure>
+<figure><figcaption>Applied binary</figcaption>
+<svg id="screen" viewBox="0 0 160 160" role="img" aria-label="Applied binary raster"></svg></figure>
+<figure><figcaption>Draft binary</figcaption>
+<svg id="draft-screen" viewBox="0 0 160 160" role="img" aria-label="Draft binary raster"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED RANK MATRIX / ZERO-BASED</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable rank matrix">
+<table><caption>Applied rank positions, repeated across the 16 × 16 field</caption><tbody id="ranks"></tbody></table></div></section>
+<aside><p class="label">SCREEN CONTROL / DRAFT</p>
+<label for="field">Synthetic field</label><select id="field"></select>
+<label for="size">Rank matrix size</label><select id="size"><option>2</option><option selected>4</option><option>8</option></select>
+<label for="offset">Brightness offset <output id="offset-value">0</output></label><input id="offset" type="range" min="-128" max="128" step="1" value="0">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study fields</h2><div class="presets" id="presets"></div>
+<p>White coverage is a count of samples assigned 255. Average and signed error are arithmetic means of encoded grayscale values (0–255), not real light or ink.</p>
+</aside></div>
+<section class="notes"><h2>Threshold arithmetic</h2>
+<p>The mathematically generated rank matrix places each rank once. A pixel is white exactly when 2 × n² × value &gt; (2 × rank + 1) × 255. No downloaded threshold maps. Conceptual reference: <a href="https://imagemagick.org/command-line-options/">ImageMagick command-line reference</a>, ordered dithering. The original synthetic fields are not uploaded images or tools for real print manufacture.</p></section>
+</main><footer>Independent raster education · original patterns · no image upload</footer><script type="module" src="./app.mjs"></script></body></html>
