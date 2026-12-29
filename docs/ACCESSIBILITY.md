@@ -1,0 +1,3 @@
+# Accessibility
+
+Native select fields, buttons and integer range input operate by keyboard or touch. Draft and applied raster figures have visible captions and accessible SVG labels; their exact numeric results are available in text receipts, and the rank matrix is a native table. The table can be focused and scrolled locally. Numeric coverage and signed error provide equivalent distinctions without color perception. Offset value is visible. The layout reflows to one column and raster figures to two columns on the smallest widths. No animation, flashing, audio, remote fonts or uploaded images. Browser tests cover representative widths and reduced motion, not a formal accessibility certification.
