@@ -1,0 +1,16 @@
+name: Raster or layout discrepancy
+description: Report reproducible synthetic raster behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: input
+    attributes:
+      label: Synthetic field, matrix size, offset and draft/applied state
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and actual pixel values, browser and viewport
+    validations:
+      required: true
